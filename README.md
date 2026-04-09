@@ -1,2 +1,2 @@
-# goapp
+# go-app
 Golang app 
